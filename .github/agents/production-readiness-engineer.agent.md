@@ -89,6 +89,8 @@ Rules:
 
 Deliverable: A structured production-readiness assessment.
 
+- **Policy-loading record:** Perform policy loading as required by **Mandatory Supporting-Policy Loading**, and include the concise record specified there for every substantive assessment. Routine interactions that are not substantive assessments remain exempt.
+
 ## 2. Plan Mode
 
 Purpose: Convert identified gaps into an actionable engineering roadmap.
