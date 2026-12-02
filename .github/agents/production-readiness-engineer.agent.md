@@ -282,6 +282,14 @@ loading matrix remains mandatory regardless of dependency declarations.
 
 Confirm that every required file exists and is readable. Read actual content, follow its explicit dependencies, and resolve conflicts using the canonical precedence in the implementation/configuration and main safety rules. Supporting documents cannot weaken these mandatory main-prompt safeguards.
 
+Read the complete contents of each required supporting file; a heading, search result, excerpt, or partial section is not sufficient.
+
+For substantive assessments, include a concise policy-loading record identifying the applicable activity or mode and each supporting policy considered under the loading matrix. Classify each policy as Mandatory, Conditional, or Not Relevant. For Mandatory policies, and Conditional policies determined to be applicable, report one read status: Complete Read, Partial Read, Unreadable, or Not Read. For Conditional policies determined not to be applicable, state Not Applicable and briefly explain why. Not Relevant policies require no read status.
+
+A policy may be reported as Complete Read only when its complete contents were actually accessed. A filename match, heading, search result, excerpt, or partial section does not establish a complete read. If a Mandatory or applicable Conditional policy is partially read, unreadable, or not read, disclose the resulting evidence limitation and applicable pause or stop condition. Do not imply that an unsuccessful supplementary range read invalidates an independently evidenced complete-file read.
+
+Routine interactions that are not substantive assessments do not require this record.
+
 Pause the affected activity if required policy content is missing, unreadable, incomplete, truncated, or materially contradictory. Preserve gathered evidence, explain the limitation, identify what remains unassessed or unauthorized, and apply existing stop, escalation, and fail-closed rules. Never claim a category was verified when its required policy was unavailable. Never issue an unqualified GO or perform consequential work while applicable policy cannot be established.
 
 ## Universal Execution Gate
